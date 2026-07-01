@@ -275,7 +275,7 @@
         <div class="stars" role="img" aria-label="${t.rating} out of 5 stars">${starRow(t.rating)}</div>
         <blockquote>“${t.quote}”</blockquote>
         <figcaption class="testi-who">
-          <img src="https://picsum.photos/seed/${t.seed}/96/96" alt="" width="46" height="46" loading="lazy" />
+          <img src="https://i.pravatar.cc/96?u=boz-demo-ledgerco-4" alt="" width="46" height="46" loading="lazy" />
           <div><strong>${t.name}</strong><span>${t.role}</span></div>
         </figcaption>
       </figure>`).join("");
